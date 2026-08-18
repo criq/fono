@@ -1,7 +1,7 @@
 {
 	"name": "criq/fono",
 	"description": "telephone number validator",
-	"version": "4.20260116.1",
+	"version": "4.20260818.1",
 	"type": "library",
 	"autoload": {
 		"psr-4": {
@@ -9,6 +9,7 @@
 		}
 	},
 	"require": {
+		"php": ">=8.4",
 		"criq/katu": "^4.20240130.1",
 		"giggsey/libphonenumber-for-php": "@stable"
 	}
